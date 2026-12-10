@@ -1,0 +1,10 @@
+defaults: base.yaml
+run_name: "phikon_v2_svm"
+feature_set: "phikon_v2"
+feature_dim: 1024
+classifier_head: "svm"
+pooling: "mean"
+svm_params:
+  C: 1.0
+  kernel: "rbf"
+  probability: true

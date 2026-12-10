@@ -1,0 +1,71 @@
+2026-12-08 16:01:58,726 INFO Config: baseline_cnn_gat_svm_diversity  device: cuda
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_160159-hwlcltfx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run baseline_cnn_gat_svm_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/hwlcltfx
+2026-12-08 16:01:59,562 INFO seed 0 fold 0: 278 train / 70 val
+2026-12-08 16:05:21,241 INFO seed 0 fold 1: 278 train / 70 val
+2026-12-08 16:09:02,018 INFO seed 0 fold 2: 279 train / 69 val
+2026-12-08 16:12:43,398 INFO seed 0 fold 3: 279 train / 69 val
+2026-12-08 16:16:23,790 INFO seed 0 fold 4: 278 train / 70 val
+2026-12-08 16:20:05,180 INFO seed 1 fold 0: 278 train / 70 val
+2026-12-08 16:23:45,789 INFO seed 1 fold 1: 278 train / 70 val
+2026-12-08 16:27:26,939 INFO seed 1 fold 2: 279 train / 69 val
+2026-12-08 16:31:07,245 INFO seed 1 fold 3: 279 train / 69 val
+2026-12-08 16:34:48,700 INFO seed 1 fold 4: 278 train / 70 val
+2026-12-08 16:38:47,322 INFO seed 2 fold 0: 278 train / 70 val
+2026-12-08 16:43:00,526 INFO seed 2 fold 1: 278 train / 70 val
+2026-12-08 16:47:19,522 INFO seed 2 fold 2: 279 train / 69 val
+2026-12-08 16:51:44,496 INFO seed 2 fold 3: 279 train / 69 val
+2026-12-08 16:56:08,803 INFO seed 2 fold 4: 278 train / 70 val
+2026-12-08 17:00:34,373 INFO seed 3 fold 0: 278 train / 70 val
+2026-12-08 17:04:59,240 INFO seed 3 fold 1: 278 train / 70 val
+2026-12-08 17:09:26,342 INFO seed 3 fold 2: 279 train / 69 val
+2026-12-08 17:13:03,746 INFO seed 3 fold 3: 279 train / 69 val
+2026-12-08 17:16:20,228 INFO seed 3 fold 4: 278 train / 70 val
+2026-12-08 17:19:37,694 INFO seed 4 fold 0: 278 train / 70 val
+2026-12-08 17:22:54,449 INFO seed 4 fold 1: 278 train / 70 val
+2026-12-08 17:26:12,122 INFO seed 4 fold 2: 279 train / 69 val
+2026-12-08 17:29:28,927 INFO seed 4 fold 3: 279 train / 69 val
+2026-12-08 17:32:46,174 INFO seed 4 fold 4: 278 train / 70 val
+2026-12-08 17:36:08,674 INFO FINAL  AUROC=0.847 [0.803,0.887]  BalAcc=0.779 [0.733,0.822]  Brier=0.170 [0.138,0.203]
+2026-12-08 17:36:09,435 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv
+wandb: updating run metadata; uploading artifact run-hwlcltfx-roc_curve_table; uploading artifact run-hwlcltfx-confusion_matrix_table
+wandb: uploading artifact run-hwlcltfx-roc_curve_table; uploading artifact run-hwlcltfx-confusion_matrix_table
+wandb: uploading artifact run-hwlcltfx-confusion_matrix_table
+wandb: uploading history steps 1273-1276, summary, console lines 25-26
+wandb: 
+wandb: Run history:
+wandb: fold_auroc/seed0_fold0 ▁
+wandb: fold_auroc/seed0_fold1 ▁
+wandb: fold_auroc/seed0_fold2 ▁
+wandb: fold_auroc/seed0_fold3 ▁
+wandb: fold_auroc/seed0_fold4 ▁
+wandb: fold_auroc/seed1_fold0 ▁
+wandb: fold_auroc/seed1_fold1 ▁
+wandb: fold_auroc/seed1_fold2 ▁
+wandb: fold_auroc/seed1_fold3 ▁
+wandb: fold_auroc/seed1_fold4 ▁
+wandb:                   +165 ...
+wandb: 
+wandb: Run summary:
+wandb:                   final/auroc 0.84715
+wandb:             final/auroc_ci_hi 0.88687
+wandb:             final/auroc_ci_lo 0.80278
+wandb:       final/balanced_accuracy 0.77875
+wandb: final/balanced_accuracy_ci_hi 0.82155
+wandb: final/balanced_accuracy_ci_lo 0.73275
+wandb:                   final/brier 0.1697
+wandb:             final/brier_ci_hi 0.20254
+wandb:             final/brier_ci_lo 0.1383
+wandb:        fold_auroc/seed0_fold0 0.85131
+wandb:                          +174 ...
+wandb: 
+wandb: 🚀 View run baseline_cnn_gat_svm_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/hwlcltfx
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 5 W&B file(s), 3 media file(s), 4 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_160159-hwlcltfx/logs

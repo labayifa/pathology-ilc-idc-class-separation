@@ -1,0 +1,9 @@
+defaults: base.yaml
+run_name: "virchow2_lr"
+feature_set: "virchow2"
+feature_dim: 2560
+classifier_head: "lr"
+pooling: "mean"
+lr_params:
+  C: 1.0
+  max_iter: 2000

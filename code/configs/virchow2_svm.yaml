@@ -1,0 +1,10 @@
+defaults: base.yaml
+run_name: "virchow2_svm"
+feature_set: "virchow2"
+feature_dim: 2560
+classifier_head: "svm"
+pooling: "mean"
+svm_params:
+  C: 1.0
+  kernel: "rbf"
+  probability: true

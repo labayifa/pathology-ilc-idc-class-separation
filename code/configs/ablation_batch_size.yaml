@@ -1,0 +1,21 @@
+# Batch-size ablation: gradient accumulation over N patients per optimizer
+# step, for every torch-trained head (sklearn heads -- lr, svm, gat_lr,
+# gat_svm -- have no batch-size concept, so they're excluded). batch_size=1
+# reproduces the original per-patient update exactly, used as the baseline
+# point of the sweep rather than a separate code path.
+# 6 head types x 2 feature sets x 4 batch sizes = 48 runs.
+base_configs:
+  - uni2h_mlp.yaml
+  - uni2h_mil.yaml
+  - uni2h_attention.yaml
+  - uni2h_gat.yaml
+  - uni2h_gat_mlp.yaml
+  - uni2h_gat_mil.yaml
+  - baseline_cnn_mlp.yaml
+  - baseline_cnn_mil.yaml
+  - baseline_cnn_attention.yaml
+  - baseline_cnn_gat.yaml
+  - baseline_cnn_gat_mlp.yaml
+  - baseline_cnn_gat_mil.yaml
+grid:
+  train.batch_size: [1, 4, 8, 16]

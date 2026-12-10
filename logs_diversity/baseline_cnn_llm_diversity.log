@@ -1,0 +1,57 @@
+2026-12-08 14:09:03,638 INFO Config: baseline_cnn_llm_diversity  device: cuda
+2026-12-08 14:09:03,639 INFO Loading Qwen/Qwen2.5-0.5B-Instruct...
+2026-12-08 14:09:03,688 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-08 14:09:03,706 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:03,730 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:03,753 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:03,773 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:03,803 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-08 14:09:03,840 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-08 14:09:03,862 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:03,892 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:03,990 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:04,019 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:04,134 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:04,171 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:04,414 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-08 14:09:04,445 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-08 14:09:04,463 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-08 14:09:04,816 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-08 14:09:04,845 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-08 14:09:05,863 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors "HTTP/1.1 302 Found"
+2026-12-08 14:09:05,891 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/xet-read-token/7ae557604adf67be50417f59c2c2f167def9a775 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 25213.47it/s]
+2026-12-08 14:09:14,153 INFO HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-08 14:09:14,174 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fgeneration_config.json=&etag=%22dfc11073787daf1b0f9c0f1499487ab5f4c93738%22 "HTTP/1.1 200 OK"
+2026-12-08 14:09:14,769 INFO fold 0: 278 train / 70 val
+2026-12-08 14:09:55,194 INFO fold 1: 278 train / 70 val
+2026-12-08 14:10:12,337 INFO fold 2: 279 train / 69 val
+2026-12-08 14:10:34,284 INFO fold 3: 279 train / 69 val
+2026-12-08 14:10:55,640 INFO fold 4: 278 train / 70 val
+2026-12-08 14:11:16,832 INFO Parsed a label for 348/348, a confidence for 348/348
+2026-12-08 14:11:29,080 INFO FINAL (LLM)              AUROC=0.614 [0.561,0.671]  BalAcc=0.500 [0.500,0.500]  Brier=0.384 [0.343,0.427]
+2026-12-08 14:11:29,080 INFO FINAL (sign-vote control) AUROC=0.681 [0.632,0.730]  BalAcc=0.681 [0.632,0.730]  Brier=0.319 [0.270,0.368]
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_141129-vdke39ao
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run baseline_cnn_llm_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/vdke39ao
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: 
+wandb: Run summary:
+wandb:               final/llm_auroc 0.61384
+wandb:   final/llm_balanced_accuracy 0.5
+wandb:               final/llm_brier 0.38415
+wandb:           final/n_conf_parsed 348
+wandb:          final/n_label_parsed 348
+wandb: final/sign_vote_control_auroc 0.68147
+wandb: 
+wandb: 🚀 View run baseline_cnn_llm_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/vdke39ao
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_141129-vdke39ao/logs
+2026-12-08 14:11:30,425 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv

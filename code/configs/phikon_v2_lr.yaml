@@ -1,0 +1,9 @@
+defaults: base.yaml
+run_name: "phikon_v2_lr"
+feature_set: "phikon_v2"
+feature_dim: 1024
+classifier_head: "lr"
+pooling: "mean"
+lr_params:
+  C: 1.0
+  max_iter: 2000

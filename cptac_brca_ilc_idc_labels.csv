@@ -1,0 +1,135 @@
+PATIENT_ID,MORPHOLOGY,PRIMARY_DIAGNOSIS,label,reason
+01BR001,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR008,,,EXCLUDE,no histology label
+01BR009,,,EXCLUDE,no histology label
+01BR010,,,EXCLUDE,no histology label
+01BR015,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR017,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR018,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR020,,,EXCLUDE,no histology label
+01BR023,,,EXCLUDE,no histology label
+01BR025,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR026,,,EXCLUDE,no histology label
+01BR027,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR030,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR031,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR032,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR033,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+01BR040,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR042,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+01BR043,"Adenocarcinoma, NOS","Adenocarcinoma, NOS",EXCLUDE,other histology
+01BR044,"Squamous cell carcinoma, NOS","Squamous cell carcinoma, NOS",EXCLUDE,other histology
+03BR002,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+03BR004,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+03BR005,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+03BR006,"Intraductal carcinoma, noninfiltrating, NOS",Infiltrating ductular carcinoma,EXCLUDE,conflict: morphology says noninfiltrating
+03BR010,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+03BR011,,"Lobular carcinoma, NOS",ILC,lobular NOS
+03BR012,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+03BR013,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR001,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR003,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR004,,,EXCLUDE,no histology label
+05BR005,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR009,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+05BR016,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR026,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+05BR029,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR031,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR038,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR042,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR043,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR044,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR045,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR051,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR052,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR055,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+05BR058,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+06BR003,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+06BR005,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+06BR006,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+06BR014,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+09BR001,,,EXCLUDE,no histology label
+09BR004,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+09BR005,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+09BR007,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+100002921,,,EXCLUDE,no histology label
+100003304,,,EXCLUDE,no histology label
+100004012,,,EXCLUDE,no histology label
+100004028,,,EXCLUDE,no histology label
+11BR003,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR004,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR006,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR009,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR010,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR011,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR012,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR013,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+11BR014,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR015,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR016,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR017,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR018,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+11BR019,Infiltrating duct and lobular carcinoma,Infiltrating duct and lobular carcinoma,EXCLUDE,mixed ductal/lobular
+11BR020,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR022,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR023,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR024,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR025,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR027,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR028,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR030,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR031,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR032,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+11BR036,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR038,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR040,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR042,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR043,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR044,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR047,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+11BR049,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR050,Mucinous adenocarcinoma,Mucinous adenocarcinoma,EXCLUDE,other histology
+11BR051,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR053,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR054,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR055,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR056,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR058,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR059,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR060,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR069,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+11BR072,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR073,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR074,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR075,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+11BR080,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+13BR009,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+1488,,,EXCLUDE,no histology label
+14BR005,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+14BR008,"Lobular carcinoma, NOS","Lobular carcinoma, NOS",ILC,lobular NOS
+14BR014,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+15BR003,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+16BR012,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR002,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR003,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR004,Infiltrating duct mixed with other types of carcinoma,Infiltrating duct mixed with other types of carcinoma,EXCLUDE,mixed ductal/lobular
+18BR006,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR007,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR009,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR010,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR016,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR017,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+18BR019,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR001,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR002,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR005,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR006,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR007,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+20BR008,Intraductal papillary adenocarcinoma with invasion,Noninfiltrating intraductal papillary adenocarcinoma,EXCLUDE,other histology
+21BR001,,,EXCLUDE,no histology label
+21BR002,,,EXCLUDE,no histology label
+21BR010,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+22BR005,Intraductal carcinoma and lobular carcinoma in situ,Infiltrating duct and lobular carcinoma,EXCLUDE,mixed ductal/lobular
+22BR006,"Infiltrating duct carcinoma, NOS",Infiltrating ductular carcinoma,IDC,infiltrating duct NOS
+604,,,EXCLUDE,no histology label

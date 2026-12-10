@@ -1,0 +1,69 @@
+2026-12-08 13:22:24,663 INFO Config: uni2h_gat_mlp_diversity  device: cuda
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_132225-3x1r3l0s
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run uni2h_gat_mlp_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/3x1r3l0s
+2026-12-08 13:22:30,377 INFO seed 0 fold 0: 278 train / 70 val
+2026-12-08 13:25:13,711 INFO seed 0 fold 1: 278 train / 70 val
+2026-12-08 13:27:56,208 INFO seed 0 fold 2: 279 train / 69 val
+2026-12-08 13:30:38,669 INFO seed 0 fold 3: 279 train / 69 val
+2026-12-08 13:33:21,009 INFO seed 0 fold 4: 278 train / 70 val
+2026-12-08 13:36:03,381 INFO seed 1 fold 0: 278 train / 70 val
+2026-12-08 13:38:45,737 INFO seed 1 fold 1: 278 train / 70 val
+2026-12-08 13:41:28,089 INFO seed 1 fold 2: 279 train / 69 val
+2026-12-08 13:44:10,569 INFO seed 1 fold 3: 279 train / 69 val
+2026-12-08 13:46:52,884 INFO seed 1 fold 4: 278 train / 70 val
+2026-12-08 13:49:35,224 INFO seed 2 fold 0: 278 train / 70 val
+2026-12-08 13:52:17,377 INFO seed 2 fold 1: 278 train / 70 val
+2026-12-08 13:54:59,901 INFO seed 2 fold 2: 279 train / 69 val
+2026-12-08 13:57:42,328 INFO seed 2 fold 3: 279 train / 69 val
+2026-12-08 14:00:24,604 INFO seed 2 fold 4: 278 train / 70 val
+2026-12-08 14:03:07,283 INFO seed 3 fold 0: 278 train / 70 val
+2026-12-08 14:05:50,537 INFO seed 3 fold 1: 278 train / 70 val
+2026-12-08 14:08:34,351 INFO seed 3 fold 2: 279 train / 69 val
+2026-12-08 14:12:32,664 INFO seed 3 fold 3: 279 train / 69 val
+2026-12-08 14:16:28,043 INFO seed 3 fold 4: 278 train / 70 val
+2026-12-08 14:20:24,367 INFO seed 4 fold 0: 278 train / 70 val
+2026-12-08 14:24:20,419 INFO seed 4 fold 1: 278 train / 70 val
+2026-12-08 14:28:16,541 INFO seed 4 fold 2: 279 train / 69 val
+2026-12-08 14:32:12,324 INFO seed 4 fold 3: 279 train / 69 val
+2026-12-08 14:36:08,541 INFO seed 4 fold 4: 278 train / 70 val
+2026-12-08 14:40:10,839 INFO FINAL  AUROC=0.932 [0.904,0.956]  BalAcc=0.868 [0.831,0.902]  Brier=0.105 [0.078,0.132]
+2026-12-08 14:40:11,610 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv
+wandb: updating run metadata; uploading artifact run-3x1r3l0s-roc_curve_table; uploading artifact run-3x1r3l0s-confusion_matrix_table
+wandb: uploading artifact run-3x1r3l0s-roc_curve_table; uploading artifact run-3x1r3l0s-confusion_matrix_table
+wandb: 
+wandb: Run history:
+wandb: fold_auroc/seed0_fold0 ▁
+wandb: fold_auroc/seed0_fold1 ▁
+wandb: fold_auroc/seed0_fold2 ▁
+wandb: fold_auroc/seed0_fold3 ▁
+wandb: fold_auroc/seed0_fold4 ▁
+wandb: fold_auroc/seed1_fold0 ▁
+wandb: fold_auroc/seed1_fold1 ▁
+wandb: fold_auroc/seed1_fold2 ▁
+wandb: fold_auroc/seed1_fold3 ▁
+wandb: fold_auroc/seed1_fold4 ▁
+wandb:                   +165 ...
+wandb: 
+wandb: Run summary:
+wandb:                   final/auroc 0.93151
+wandb:             final/auroc_ci_hi 0.95639
+wandb:             final/auroc_ci_lo 0.90437
+wandb:       final/balanced_accuracy 0.86791
+wandb: final/balanced_accuracy_ci_hi 0.90243
+wandb: final/balanced_accuracy_ci_lo 0.83066
+wandb:                   final/brier 0.1047
+wandb:             final/brier_ci_hi 0.13247
+wandb:             final/brier_ci_lo 0.07778
+wandb:        fold_auroc/seed0_fold0 0.91095
+wandb:                          +174 ...
+wandb: 
+wandb: 🚀 View run uni2h_gat_mlp_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/3x1r3l0s
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 5 W&B file(s), 3 media file(s), 4 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_132225-3x1r3l0s/logs

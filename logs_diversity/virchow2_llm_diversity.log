@@ -1,0 +1,40 @@
+2026-12-08 14:41:07,264 INFO Config: virchow2_llm_diversity  device: cuda
+2026-12-08 14:41:07,265 INFO Loading Qwen/Qwen2.5-0.5B-Instruct...
+2026-12-08 14:41:07,307 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-08 14:41:07,337 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-08 14:41:07,359 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-08 14:41:07,745 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+2026-12-08 14:41:07,776 INFO HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 26161.40it/s]
+2026-12-08 14:41:09,774 INFO fold 0: 278 train / 70 val
+2026-12-08 14:41:28,285 INFO fold 1: 278 train / 70 val
+2026-12-08 14:41:49,226 INFO fold 2: 279 train / 69 val
+2026-12-08 14:42:09,880 INFO fold 3: 279 train / 69 val
+2026-12-08 14:42:29,163 INFO fold 4: 278 train / 70 val
+2026-12-08 14:42:50,370 INFO Parsed a label for 348/348, a confidence for 348/348
+2026-12-08 14:43:02,333 INFO FINAL (LLM)              AUROC=0.534 [0.477,0.594]  BalAcc=0.500 [0.500,0.500]  Brier=0.400 [0.357,0.443]
+2026-12-08 14:43:02,333 INFO FINAL (sign-vote control) AUROC=0.710 [0.661,0.759]  BalAcc=0.710 [0.661,0.759]  Brier=0.290 [0.241,0.339]
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_144302-04yfu04e
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run virchow2_llm_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/04yfu04e
+wandb: updating run metadata; uploading summary
+wandb: uploading summary
+wandb: 
+wandb: Run summary:
+wandb:               final/llm_auroc 0.53368
+wandb:   final/llm_balanced_accuracy 0.5
+wandb:               final/llm_brier 0.40015
+wandb:           final/n_conf_parsed 348
+wandb:          final/n_label_parsed 348
+wandb: final/sign_vote_control_auroc 0.71013
+wandb: 
+wandb: 🚀 View run virchow2_llm_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/04yfu04e
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_144302-04yfu04e/logs
+2026-12-08 14:43:03,707 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv

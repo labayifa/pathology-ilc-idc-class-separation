@@ -1,0 +1,70 @@
+2026-12-08 14:43:07,183 INFO Config: uni2h_mlp_diversity  device: cuda
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_144307-vqzepc4f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run uni2h_mlp_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/vqzepc4f
+2026-12-08 14:43:07,915 INFO seed 0 fold 0: 278 train / 70 val
+2026-12-08 14:47:26,559 INFO seed 0 fold 1: 278 train / 70 val
+2026-12-08 14:51:45,491 INFO seed 0 fold 2: 279 train / 69 val
+2026-12-08 14:56:03,853 INFO seed 0 fold 3: 279 train / 69 val
+2026-12-08 15:00:22,020 INFO seed 0 fold 4: 278 train / 70 val
+2026-12-08 15:04:40,808 INFO seed 1 fold 0: 278 train / 70 val
+2026-12-08 15:08:59,111 INFO seed 1 fold 1: 278 train / 70 val
+2026-12-08 15:13:17,114 INFO seed 1 fold 2: 279 train / 69 val
+2026-12-08 15:17:35,273 INFO seed 1 fold 3: 279 train / 69 val
+2026-12-08 15:21:51,802 INFO seed 1 fold 4: 278 train / 70 val
+2026-12-08 15:26:09,583 INFO seed 2 fold 0: 278 train / 70 val
+2026-12-08 15:30:27,365 INFO seed 2 fold 1: 278 train / 70 val
+2026-12-08 15:34:48,387 INFO seed 2 fold 2: 279 train / 69 val
+2026-12-08 15:39:26,182 INFO seed 2 fold 3: 279 train / 69 val
+2026-12-08 15:44:00,737 INFO seed 2 fold 4: 278 train / 70 val
+2026-12-08 15:48:28,381 INFO seed 3 fold 0: 278 train / 70 val
+2026-12-08 15:52:56,255 INFO seed 3 fold 1: 278 train / 70 val
+2026-12-08 15:57:22,731 INFO seed 3 fold 2: 279 train / 69 val
+2026-12-08 16:01:48,098 INFO seed 3 fold 3: 279 train / 69 val
+2026-12-08 16:06:23,148 INFO seed 3 fold 4: 278 train / 70 val
+2026-12-08 16:11:21,287 INFO seed 4 fold 0: 278 train / 70 val
+2026-12-08 16:16:19,483 INFO seed 4 fold 1: 278 train / 70 val
+2026-12-08 16:21:17,991 INFO seed 4 fold 2: 279 train / 69 val
+2026-12-08 16:26:15,607 INFO seed 4 fold 3: 279 train / 69 val
+2026-12-08 16:31:13,042 INFO seed 4 fold 4: 278 train / 70 val
+2026-12-08 16:36:16,905 INFO FINAL  AUROC=0.921 [0.891,0.949]  BalAcc=0.854 [0.816,0.889]  Brier=0.121 [0.091,0.152]
+2026-12-08 16:36:17,671 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv
+wandb: updating run metadata; uploading artifact run-vqzepc4f-roc_curve_table; uploading artifact run-vqzepc4f-confusion_matrix_table
+wandb: uploading artifact run-vqzepc4f-roc_curve_table; uploading artifact run-vqzepc4f-confusion_matrix_table
+wandb: uploading history steps 2523-2526, summary, console lines 25-26
+wandb: 
+wandb: Run history:
+wandb: fold_auroc/seed0_fold0 ▁
+wandb: fold_auroc/seed0_fold1 ▁
+wandb: fold_auroc/seed0_fold2 ▁
+wandb: fold_auroc/seed0_fold3 ▁
+wandb: fold_auroc/seed0_fold4 ▁
+wandb: fold_auroc/seed1_fold0 ▁
+wandb: fold_auroc/seed1_fold1 ▁
+wandb: fold_auroc/seed1_fold2 ▁
+wandb: fold_auroc/seed1_fold3 ▁
+wandb: fold_auroc/seed1_fold4 ▁
+wandb:                   +165 ...
+wandb: 
+wandb: Run summary:
+wandb:                   final/auroc 0.92126
+wandb:             final/auroc_ci_hi 0.94881
+wandb:             final/auroc_ci_lo 0.89101
+wandb:       final/balanced_accuracy 0.85362
+wandb: final/balanced_accuracy_ci_hi 0.88891
+wandb: final/balanced_accuracy_ci_lo 0.81642
+wandb:                   final/brier 0.1212
+wandb:             final/brier_ci_hi 0.15151
+wandb:             final/brier_ci_lo 0.09111
+wandb:        fold_auroc/seed0_fold0 0.90645
+wandb:                          +174 ...
+wandb: 
+wandb: 🚀 View run uni2h_mlp_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/vqzepc4f
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 5 W&B file(s), 3 media file(s), 4 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_144307-vqzepc4f/logs

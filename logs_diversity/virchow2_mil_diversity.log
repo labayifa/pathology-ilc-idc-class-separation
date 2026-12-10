@@ -1,0 +1,69 @@
+2026-12-08 13:22:24,636 INFO Config: virchow2_mil_diversity  device: cuda
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_132225-te8o0jht
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run virchow2_mil_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/te8o0jht
+2026-12-08 13:22:42,518 INFO seed 0 fold 0: 278 train / 70 val
+2026-12-08 13:24:38,375 INFO seed 0 fold 1: 278 train / 70 val
+2026-12-08 13:26:28,773 INFO seed 0 fold 2: 279 train / 69 val
+2026-12-08 13:28:19,355 INFO seed 0 fold 3: 279 train / 69 val
+2026-12-08 13:30:10,216 INFO seed 0 fold 4: 278 train / 70 val
+2026-12-08 13:32:00,942 INFO seed 1 fold 0: 278 train / 70 val
+2026-12-08 13:33:51,574 INFO seed 1 fold 1: 278 train / 70 val
+2026-12-08 13:35:42,076 INFO seed 1 fold 2: 279 train / 69 val
+2026-12-08 13:37:32,730 INFO seed 1 fold 3: 279 train / 69 val
+2026-12-08 13:39:23,062 INFO seed 1 fold 4: 278 train / 70 val
+2026-12-08 13:41:13,476 INFO seed 2 fold 0: 278 train / 70 val
+2026-12-08 13:43:04,174 INFO seed 2 fold 1: 278 train / 70 val
+2026-12-08 13:44:54,879 INFO seed 2 fold 2: 279 train / 69 val
+2026-12-08 13:46:45,618 INFO seed 2 fold 3: 279 train / 69 val
+2026-12-08 13:48:36,190 INFO seed 2 fold 4: 278 train / 70 val
+2026-12-08 13:50:26,809 INFO seed 3 fold 0: 278 train / 70 val
+2026-12-08 13:52:17,421 INFO seed 3 fold 1: 278 train / 70 val
+2026-12-08 13:54:08,425 INFO seed 3 fold 2: 279 train / 69 val
+2026-12-08 13:55:58,770 INFO seed 3 fold 3: 279 train / 69 val
+2026-12-08 13:57:49,407 INFO seed 3 fold 4: 278 train / 70 val
+2026-12-08 13:59:40,105 INFO seed 4 fold 0: 278 train / 70 val
+2026-12-08 14:01:31,106 INFO seed 4 fold 1: 278 train / 70 val
+2026-12-08 14:03:21,943 INFO seed 4 fold 2: 279 train / 69 val
+2026-12-08 14:05:13,250 INFO seed 4 fold 3: 279 train / 69 val
+2026-12-08 14:07:04,701 INFO seed 4 fold 4: 278 train / 70 val
+2026-12-08 14:09:02,558 INFO FINAL  AUROC=0.955 [0.931,0.975]  BalAcc=0.905 [0.874,0.935]  Brier=0.080 [0.056,0.106]
+2026-12-08 14:09:03,180 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv
+wandb: updating run metadata; uploading artifact run-te8o0jht-roc_curve_table; uploading artifact run-te8o0jht-confusion_matrix_table
+wandb: uploading artifact run-te8o0jht-roc_curve_table; uploading artifact run-te8o0jht-confusion_matrix_table
+wandb: 
+wandb: Run history:
+wandb: fold_auroc/seed0_fold0 ▁
+wandb: fold_auroc/seed0_fold1 ▁
+wandb: fold_auroc/seed0_fold2 ▁
+wandb: fold_auroc/seed0_fold3 ▁
+wandb: fold_auroc/seed0_fold4 ▁
+wandb: fold_auroc/seed1_fold0 ▁
+wandb: fold_auroc/seed1_fold1 ▁
+wandb: fold_auroc/seed1_fold2 ▁
+wandb: fold_auroc/seed1_fold3 ▁
+wandb: fold_auroc/seed1_fold4 ▁
+wandb:                   +165 ...
+wandb: 
+wandb: Run summary:
+wandb:                   final/auroc 0.95468
+wandb:             final/auroc_ci_hi 0.97477
+wandb:             final/auroc_ci_lo 0.93124
+wandb:       final/balanced_accuracy 0.90509
+wandb: final/balanced_accuracy_ci_hi 0.93452
+wandb: final/balanced_accuracy_ci_lo 0.87382
+wandb:                   final/brier 0.08032
+wandb:             final/brier_ci_hi 0.10571
+wandb:             final/brier_ci_lo 0.05588
+wandb:        fold_auroc/seed0_fold0 0.9375
+wandb:                          +174 ...
+wandb: 
+wandb: 🚀 View run virchow2_mil_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/te8o0jht
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 5 W&B file(s), 3 media file(s), 4 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_132225-te8o0jht/logs

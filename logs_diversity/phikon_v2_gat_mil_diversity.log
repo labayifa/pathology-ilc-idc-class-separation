@@ -1,0 +1,69 @@
+2026-12-08 15:34:36,309 INFO Config: phikon_v2_gat_mil_diversity  device: cuda
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /home/ubuntu/.netrc.
+wandb: Currently logged in as: <redacted> to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /opt/dlami/nvme/pathology/code/wandb/run-20261208_153436-s0qq4wpg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run phikon_v2_gat_mil_diversity
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/s0qq4wpg
+2026-12-08 15:34:37,077 INFO seed 0 fold 0: 278 train / 70 val
+2026-12-08 15:38:00,301 INFO seed 0 fold 1: 278 train / 70 val
+2026-12-08 15:41:30,196 INFO seed 0 fold 2: 279 train / 69 val
+2026-12-08 15:44:46,958 INFO seed 0 fold 3: 279 train / 69 val
+2026-12-08 15:48:03,720 INFO seed 0 fold 4: 278 train / 70 val
+2026-12-08 15:51:20,173 INFO seed 1 fold 0: 278 train / 70 val
+2026-12-08 15:54:36,731 INFO seed 1 fold 1: 278 train / 70 val
+2026-12-08 15:57:52,681 INFO seed 1 fold 2: 279 train / 69 val
+2026-12-08 16:01:09,191 INFO seed 1 fold 3: 279 train / 69 val
+2026-12-08 16:04:23,230 INFO seed 1 fold 4: 278 train / 70 val
+2026-12-08 16:08:00,620 INFO seed 2 fold 0: 278 train / 70 val
+2026-12-08 16:11:39,797 INFO seed 2 fold 1: 278 train / 70 val
+2026-12-08 16:15:18,609 INFO seed 2 fold 2: 279 train / 69 val
+2026-12-08 16:18:57,299 INFO seed 2 fold 3: 279 train / 69 val
+2026-12-08 16:22:36,023 INFO seed 2 fold 4: 278 train / 70 val
+2026-12-08 16:26:14,569 INFO seed 3 fold 0: 278 train / 70 val
+2026-12-08 16:29:53,110 INFO seed 3 fold 1: 278 train / 70 val
+2026-12-08 16:33:32,045 INFO seed 3 fold 2: 279 train / 69 val
+2026-12-08 16:37:17,818 INFO seed 3 fold 3: 279 train / 69 val
+2026-12-08 16:41:19,469 INFO seed 3 fold 4: 278 train / 70 val
+2026-12-08 16:45:41,582 INFO seed 4 fold 0: 278 train / 70 val
+2026-12-08 16:50:01,707 INFO seed 4 fold 1: 278 train / 70 val
+2026-12-08 16:54:23,935 INFO seed 4 fold 2: 279 train / 69 val
+2026-12-08 16:58:46,745 INFO seed 4 fold 3: 279 train / 69 val
+2026-12-08 17:03:08,828 INFO seed 4 fold 4: 278 train / 70 val
+2026-12-08 17:07:37,170 INFO FINAL  AUROC=0.928 [0.900,0.954]  BalAcc=0.862 [0.824,0.897]  Brier=0.107 [0.082,0.134]
+2026-12-08 17:07:37,752 INFO Appended results to /opt/dlami/nvme/pathology/code/../results_diversity/results_summary.csv
+wandb: updating run metadata; uploading artifact run-s0qq4wpg-roc_curve_table; uploading artifact run-s0qq4wpg-confusion_matrix_table
+wandb: uploading artifact run-s0qq4wpg-roc_curve_table; uploading artifact run-s0qq4wpg-confusion_matrix_table
+wandb: 
+wandb: Run history:
+wandb: fold_auroc/seed0_fold0 ▁
+wandb: fold_auroc/seed0_fold1 ▁
+wandb: fold_auroc/seed0_fold2 ▁
+wandb: fold_auroc/seed0_fold3 ▁
+wandb: fold_auroc/seed0_fold4 ▁
+wandb: fold_auroc/seed1_fold0 ▁
+wandb: fold_auroc/seed1_fold1 ▁
+wandb: fold_auroc/seed1_fold2 ▁
+wandb: fold_auroc/seed1_fold3 ▁
+wandb: fold_auroc/seed1_fold4 ▁
+wandb:                   +165 ...
+wandb: 
+wandb: Run summary:
+wandb:                   final/auroc 0.92809
+wandb:             final/auroc_ci_hi 0.95429
+wandb:             final/auroc_ci_lo 0.8997
+wandb:       final/balanced_accuracy 0.86211
+wandb: final/balanced_accuracy_ci_hi 0.89654
+wandb: final/balanced_accuracy_ci_lo 0.82389
+wandb:                   final/brier 0.10748
+wandb:             final/brier_ci_hi 0.13409
+wandb:             final/brier_ci_lo 0.08234
+wandb:        fold_auroc/seed0_fold0 0.94853
+wandb:                          +174 ...
+wandb: 
+wandb: 🚀 View run phikon_v2_gat_mil_diversity at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc/runs/s0qq4wpg
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/ayifa/pathology-ilc-idc
+wandb: Synced 5 W&B file(s), 3 media file(s), 4 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261208_153436-s0qq4wpg/logs
