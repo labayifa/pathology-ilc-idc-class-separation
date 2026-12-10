@@ -107,6 +107,10 @@ pylibjpeg pylibjpeg-openjpeg python-gdcm`.
    (44 architecture configs: 4 backbones x 11 heads, see `configs/`). Logs to
    WandB, a SQLite experiment DB (`results_expanded/experiments.db`, not
    committed), and appends to `results_expanded/results_summary.csv`.
+   Each (seed, fold) run now seeds weight initialization, dropout and GPU
+   kernels (`seed_everything()`), so reruns reproduce exactly; the runs
+   reported in the paper predate this and were not seeded, so reruns will
+   not bit-match them.
 7. **Run everything in parallel on one GPU** — `run_architecture_sweep_expanded.sh` /
    `run_additional_backbones_sweep.sh` orchestrate the full sweep with a
    bounded concurrency pool, skipping configs already present in
@@ -138,6 +142,15 @@ pylibjpeg pylibjpeg-openjpeg python-gdcm`.
     wrote (no GPU, no checkpoints): ECE, a validated prevalence-aware
     recalibration, class-conditional conformal coverage, and selective
     prediction, writing CSVs + 2 figures to `results_cptac/uncertainty/`.
+16. **Reader-stratified check** — `python cptac_reader_stratified.py` splits
+    the CPTAC metrics by which decoder read each slide in the original
+    extraction (OpenSlide vs. the custom reader; per-patient assignment from
+    the DICOM transfer syntax in `cohort/cptac_reader.csv`), for both the
+    original and the diversity-aware tile-selection pipelines
+    (`results_diversity/`). Writes `results_cptac/uncertainty/reader_stratified.csv`.
+    Note: the original extraction tried OpenSlide first and fell back to the
+    custom reader; the current `open_slide_any()` (used for the
+    diversity-aware re-extraction) sends every DICOM slide to the custom reader.
 
 ### Notes on the real run
 

@@ -22,8 +22,13 @@ import argparse
 import csv
 import fcntl
 import logging
+import os
 import random
 from pathlib import Path
+
+# Must be set before CUDA initializes for cuBLAS to run deterministically
+# (see seed_everything below).
+os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
 
 import numpy as np
 import torch
@@ -238,6 +243,28 @@ def run_sklearn_fold(cfg: dict, feat_cache: FeatureCache, train_ids: list[str], 
     return {pid: float(p) for pid, p in zip(val_ids, probs)}
 
 
+def seed_everything(seed: int) -> None:
+    """Seed every RNG that touches a fold's training run (weight
+    initialization, dropout masks, Python/NumPy draws) and request
+    deterministic GPU kernels, so re-running a (seed, fold) reproduces the
+    same weights. Called once per fold with seed * 1000 + fold, the same key
+    already used for the patient-visit order.
+
+    Note: the runs reported in the paper predate this function -- their
+    weight initialization was not seeded (paper Section 6.1). Runs made with
+    this version are reproducible but will not bit-match those results.
+    warn_only=True keeps ops with no deterministic CUDA implementation
+    (e.g. some scatter/index_add used by GAT message passing) from raising;
+    PyTorch logs a warning for each such op instead."""
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+    torch.use_deterministic_algorithms(True, warn_only=True)
+
+
 def run_gat_sklearn_fold(cfg: dict, feat_cache: FeatureCache, train_ids: list[str], val_ids: list[str],
                           labels: dict[str, int], device: str, wandb_run, seed: int, fold: int,
                           conn, experiment_id: int, checkpoint_dir: Path) -> dict[str, float]:
@@ -249,6 +276,7 @@ def run_gat_sklearn_fold(cfg: dict, feat_cache: FeatureCache, train_ids: list[st
     predictions come from the properly regularized/calibrated sklearn model,
     the proxy head only exists to supply a training signal for the backbone."""
     tcfg = cfg["train"]
+    seed_everything(seed * 1000 + fold)
     proxy = GATThenMLP(cfg["feature_dim"], tcfg["hidden_dim"], cfg["gat"]["n_heads"], cfg["gat"]["n_layers"],
                         cfg["gat"]["k_neighbors"], tcfg["dropout"]).to(device)
     optimizer = build_optimizer(proxy.parameters(), tcfg)
@@ -359,6 +387,7 @@ def run_torch_fold(cfg: dict, feat_cache: FeatureCache, train_ids: list[str], va
                     conn, experiment_id: int, checkpoint_dir: Path) -> dict[str, float]:
     tcfg = cfg["train"]
     head = cfg["classifier_head"]
+    seed_everything(seed * 1000 + fold)
 
     if head == "mlp":
         model = MLP(cfg["feature_dim"], tcfg["hidden_dim"], tcfg["dropout"]).to(device)
