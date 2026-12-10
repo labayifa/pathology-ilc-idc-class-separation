@@ -4,8 +4,13 @@ Frozen pathology foundation-model features (UNI2-h, Phikon-v2, Virchow2) vs. a
 baseline ImageNet CNN, for Invasive Lobular Carcinoma (ILC) vs. Invasive
 Ductal Carcinoma (IDC) classification on a balanced, site-grouped 348-patient
 TCGA-BRCA cohort, with zero-shot external validation on the full matched
-CPTAC-BRCA cohort (n=106). See `results_expanded/results_summary.csv` for the
-complete sweep and `results_cptac/` for the external evaluation.
+CPTAC-BRCA cohort (n=106). The paper, *Beyond Discrimination: Evaluating
+Calibration and Predictive Reliability of Frozen Pathology Foundation-Model
+Features Under Cohort Shift for ILC vs IDC Classification* (MIDL 2027
+submission, under review), is in
+[`paper/MIDL_Conference_Pathology_Paper.pdf`](paper/MIDL_Conference_Pathology_Paper.pdf).
+See `results_expanded/results_summary.csv` for the complete sweep and
+`results_cptac/` for the external evaluation.
 
 **Headline result**: three frozen foundation models (UNI2-h, Phikon-v2,
 Virchow2), each with a classifier head selected in-sample from 11 candidates
@@ -24,6 +29,7 @@ same protocol (`results/`) is superseded by the above.
 ## Repo structure
 
 ```
+paper/           MIDL 2027 submission PDF (under review)
 code/            Pipeline scripts (see "Reproducing the pipeline" below)
 cohort/          Cohort definitions (patient IDs, classes, fold assignments;
                  TCGA 109-patient pilot and 348-patient expansion, CPTAC-BRCA)
