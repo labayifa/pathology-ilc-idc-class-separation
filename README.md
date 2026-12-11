@@ -8,7 +8,7 @@ CPTAC-BRCA cohort (n=106). The paper, *Beyond Discrimination: Evaluating
 Calibration and Predictive Reliability of Frozen Pathology Foundation-Model
 Features Under Cohort Shift for ILC vs IDC Classification* (MIDL 2027
 submission, under review), is in
-[`paper/MIDL_Conference_Pathology_Paper.pdf`](paper/MIDL_Conference_Pathology_Paper.pdf).
+[`paper/MIDL_Conference_Pathology_Paper_Reviewed.pdf`](paper/MIDL_Conference_Pathology_Paper_Reviewed.pdf).
 See `results_expanded/results_summary.csv` for the complete sweep and
 `results_cptac/` for the external evaluation.
 
